@@ -1,1 +1,2 @@
-<img width="2079" height="1170" alt="image" src="https://github.com/user-attachments/assets/23d15178-b693-4551-a970-5ebcd31d75e5" />
+<img width="600" height="338" alt="ElderSalt_Gif02" src="https://github.com/user-attachments/assets/ab6b71ea-0f16-4007-935d-29461eee80ee" />
+
