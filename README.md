@@ -1,2 +1,4 @@
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤ   <img width="600" height="338" alt="ElderSalt_Gif02" src="https://github.com/user-attachments/assets/ab6b71ea-0f16-4007-935d-29461eee80ee" />
+<img width="48" height="27" alt="Dandy Delilah Arthur and Pebble Recording  get-save com  (1) (1)" src="https://github.com/user-attachments/assets/dce24768-4cd9-48ea-bd9c-6c3e286d8716" />
+
+
 
